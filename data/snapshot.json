@@ -28,7 +28,7 @@
       }
     ]
   },
-  "generatedAt": "2026-11-29T10:27:04Z",
+  "generatedAt": "2026-11-30T01:26:51Z",
   "headlines": [
     {
       "author": "Tim Stebbins",
@@ -37,6 +37,14 @@
       "source": "MLB.com",
       "title": "Guardians bring back lefty Griffin on 3-year deal",
       "url": "https://www.mlb.com/guardians/news/foster-griffin-guardians-contract"
+    },
+    {
+      "author": "Shanthi Sepe-Chepuru",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/z9ch3f6zqwd3pox4li1d",
+      "published": "Mon, 30 Nov 2026 01:00:00 GMT",
+      "source": "MLB.com",
+      "title": "Every team's longest home run of 2026",
+      "url": "https://www.mlb.com/guardians/news/longest-home-run-for-each-mlb-team-in-2026"
     },
     {
       "author": "Will Leitch",
@@ -69,14 +77,6 @@
       "source": "MLB.com",
       "title": "26 things Sarah Langs is thankful for from the 2026 baseball season (which was the best!)",
       "url": "https://www.mlb.com/guardians/news/things-to-be-thankful-for-from-2026-mlb-season"
-    },
-    {
-      "author": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/wtarxcd5act1xxmgevuz",
-      "published": "Wed, 25 Nov 2026 18:55:00 GMT",
-      "source": "MLB.com",
-      "title": "Guardians sign LHP Bubic to 1-year deal",
-      "url": "https://www.mlb.com/guardians/news/kris-bubic-guardians-contract"
     }
   ],
   "heroLine": "85\u201377.",
