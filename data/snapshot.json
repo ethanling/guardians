@@ -28,8 +28,24 @@
       }
     ]
   },
-  "generatedAt": "2026-11-30T01:26:51Z",
+  "generatedAt": "2026-12-01T02:10:21Z",
   "headlines": [
+    {
+      "author": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/zmegkfswf5i7di9g0gb6",
+      "published": "Tue, 01 Dec 2026 01:41:12 GMT",
+      "source": "MLB.com",
+      "title": "Hedges, first-base plans, extensions and more Guardians takeaways",
+      "url": "https://www.mlb.com/guardians/news/guardians-offseason-updates-from-chris-antonetti"
+    },
+    {
+      "author": "Tim Stebbins",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qozvdayntpyqm2itdjpn",
+      "published": "Mon, 30 Nov 2026 23:50:55 GMT",
+      "source": "MLB.com",
+      "title": "Antonetti 'elated' with deals for Bubic, Griffin as rotation looks to be strength",
+      "url": "https://www.mlb.com/guardians/news/guardians-rotation-picture-after-signing-kris-bubic-foster-griffin"
+    },
     {
       "author": "Tim Stebbins",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1795654332/mlb/krfvm45ogylmkg9zdpzc",
@@ -61,22 +77,6 @@
       "source": "MLB.com",
       "title": "Each team's best single-game performance of '26",
       "url": "https://www.mlb.com/guardians/news/each-team-s-best-single-game-performance-in-2026"
-    },
-    {
-      "author": "Anthony Castrovince",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/oltopiumayyvgoscmxmc",
-      "published": "Fri, 27 Nov 2026 01:55:37 GMT",
-      "source": "MLB.com",
-      "title": "Presenting the 2026 ... All-Awardless Team!",
-      "url": "https://www.mlb.com/guardians/news/mlb-all-awardless-team-2026"
-    },
-    {
-      "author": "Sarah Langs",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/rr3vrwzsyg3kfprdxwgj",
-      "published": "Thu, 26 Nov 2026 05:00:00 GMT",
-      "source": "MLB.com",
-      "title": "26 things Sarah Langs is thankful for from the 2026 baseball season (which was the best!)",
-      "url": "https://www.mlb.com/guardians/news/things-to-be-thankful-for-from-2026-mlb-season"
     }
   ],
   "heroLine": "85\u201377.",
