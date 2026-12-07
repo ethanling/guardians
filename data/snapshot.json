@@ -28,8 +28,32 @@
       }
     ]
   },
-  "generatedAt": "2026-12-04T09:42:13Z",
+  "generatedAt": "2026-12-07T22:54:41Z",
   "headlines": [
+    {
+      "author": "Mandy Bell, Tim Stebbins",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/ouactexdwv5rkgqm3ibc",
+      "published": "Mon, 07 Dec 2026 17:00:00 GMT",
+      "source": "MLB.com",
+      "title": "Cleveland's top 5 catchers: MLB.com's take",
+      "url": "https://www.mlb.com/guardians/news/guardians-catchers-all-time-ranking"
+    },
+    {
+      "author": "Tim Stebbins",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/hfhq9tk2bquubegwoqqf",
+      "published": "Mon, 07 Dec 2026 15:53:38 GMT",
+      "source": "MLB.com",
+      "title": "Cleveland postpones 2027 Guards Fest",
+      "url": "https://www.mlb.com/guardians/news/guardians-postpone-2027-fan-festival"
+    },
+    {
+      "author": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
+      "published": "Wed, 02 Dec 2026 05:05:34 GMT",
+      "source": "MLB.com",
+      "title": "FAQ on CBA negotiations between MLB and MLBPA",
+      "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
+    },
     {
       "author": "Mandy Bell",
       "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/zybjcrmqke9dp7xvnxug",
@@ -47,36 +71,12 @@
       "url": "https://www.mlb.com/guardians/news/progressive-field-best-moments"
     },
     {
-      "author": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
-      "published": "Wed, 02 Dec 2026 05:05:34 GMT",
-      "source": "MLB.com",
-      "title": "FAQ on CBA negotiations between MLB and MLBPA",
-      "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
-    },
-    {
       "author": "Jordan Bastian",
       "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/jsb7lnr7iqmupsy3zlst",
       "published": "Wed, 14 Jan 2026 00:03:00 GMT",
       "source": "MLB.com",
       "title": "10 biggest trades in Guardians history",
       "url": "https://www.mlb.com/guardians/news/10-biggest-trades-in-guardians-history"
-    },
-    {
-      "author": "Jordan Bastian",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/kougcdhxwu5g5u31fp1v",
-      "published": "Tue, 13 Jan 2026 21:30:00 GMT",
-      "source": "MLB.com",
-      "title": "Guardians' all-time retired numbers",
-      "url": "https://www.mlb.com/guardians/news/cleveland-guardians-retired-numbers"
-    },
-    {
-      "author": "Mandy Bell",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/bapa4xawbspboq6u3di7",
-      "published": "Wed, 01 Dec 2021 17:33:00 GMT",
-      "source": "MLB.com",
-      "title": "10 players you forgot were on the Guardians",
-      "url": "https://www.mlb.com/guardians/news/10-players-you-forgot-were-guardians"
     }
   ],
   "heroLine": "85\u201377.",
