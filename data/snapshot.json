@@ -28,8 +28,32 @@
       }
     ]
   },
-  "generatedAt": "2026-12-07T22:54:41Z",
+  "generatedAt": "2026-12-09T05:49:37Z",
   "headlines": [
+    {
+      "author": "Tim Stebbins",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/inog7iltiopo1avjbhak",
+      "published": "Tue, 08 Dec 2026 21:52:17 GMT",
+      "source": "MLB.com",
+      "title": "A rare feat: The 9 players to hit for the cycle for Cleveland",
+      "url": "https://www.mlb.com/guardians/news/every-cycle-in-cleveland-franchise-history"
+    },
+    {
+      "author": "Jonathan Mayo",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gouop36nd2h0jzeubr2l",
+      "published": "Wed, 09 Dec 2026 05:00:00 GMT",
+      "source": "MLB.com",
+      "title": "The Minor League phase of the Rule 5 Draft is today -- here\u2019s what to know",
+      "url": "https://www.mlb.com/guardians/news/rule-5-draft-2026-minor-league-phase-preview"
+    },
+    {
+      "author": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
+      "published": "Wed, 02 Dec 2026 05:05:34 GMT",
+      "source": "MLB.com",
+      "title": "FAQ on CBA negotiations between MLB and MLBPA",
+      "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
+    },
     {
       "author": "Mandy Bell, Tim Stebbins",
       "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/ouactexdwv5rkgqm3ibc",
@@ -47,36 +71,12 @@
       "url": "https://www.mlb.com/guardians/news/guardians-postpone-2027-fan-festival"
     },
     {
-      "author": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
-      "published": "Wed, 02 Dec 2026 05:05:34 GMT",
-      "source": "MLB.com",
-      "title": "FAQ on CBA negotiations between MLB and MLBPA",
-      "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
-    },
-    {
       "author": "Mandy Bell",
       "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/zybjcrmqke9dp7xvnxug",
       "published": "Thu, 05 Nov 2026 17:52:00 GMT",
       "source": "MLB.com",
       "title": "Best Guardians of all time, by uniform number",
       "url": "https://www.mlb.com/guardians/news/best-guardians-players-by-uniform-number"
-    },
-    {
-      "author": "Mandy Bell, Tim Stebbins",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/n50zxtexwvyqnwupyfhh",
-      "published": "Thu, 05 Nov 2026 18:16:00 GMT",
-      "source": "MLB.com",
-      "title": "Top 10 moments in Progressive Field history",
-      "url": "https://www.mlb.com/guardians/news/progressive-field-best-moments"
-    },
-    {
-      "author": "Jordan Bastian",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/jsb7lnr7iqmupsy3zlst",
-      "published": "Wed, 14 Jan 2026 00:03:00 GMT",
-      "source": "MLB.com",
-      "title": "10 biggest trades in Guardians history",
-      "url": "https://www.mlb.com/guardians/news/10-biggest-trades-in-guardians-history"
     }
   ],
   "heroLine": "85\u201377.",
