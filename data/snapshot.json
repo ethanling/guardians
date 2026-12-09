@@ -28,23 +28,23 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T05:49:37Z",
+  "generatedAt": "2026-12-09T21:05:22Z",
   "headlines": [
     {
-      "author": "Tim Stebbins",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/inog7iltiopo1avjbhak",
-      "published": "Tue, 08 Dec 2026 21:52:17 GMT",
-      "source": "MLB.com",
-      "title": "A rare feat: The 9 players to hit for the cycle for Cleveland",
-      "url": "https://www.mlb.com/guardians/news/every-cycle-in-cleveland-franchise-history"
-    },
-    {
-      "author": "Jonathan Mayo",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gouop36nd2h0jzeubr2l",
+      "author": "Thomas Harrigan",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/amcfxbc61s1dmexxq0xs",
       "published": "Wed, 09 Dec 2026 05:00:00 GMT",
       "source": "MLB.com",
-      "title": "The Minor League phase of the Rule 5 Draft is today -- here\u2019s what to know",
-      "url": "https://www.mlb.com/guardians/news/rule-5-draft-2026-minor-league-phase-preview"
+      "title": "From 25-game winner to naval hero",
+      "url": "https://www.mlb.com/guardians/news/bob-feller-enlists-in-navy-for-world-war-ii"
+    },
+    {
+      "author": "Ben Weinrib",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/nnn6i9tzeaeo9nir9cfd",
+      "published": "Wed, 09 Dec 2026 19:50:00 GMT",
+      "source": "MLB.com",
+      "title": "Minor League phase of Rule 5 Draft results, pick by pick",
+      "url": "https://www.mlb.com/guardians/news/2026-rule-5-draft-minor-league-phase"
     },
     {
       "author": "",
@@ -53,6 +53,14 @@
       "source": "MLB.com",
       "title": "FAQ on CBA negotiations between MLB and MLBPA",
       "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
+    },
+    {
+      "author": "Tim Stebbins",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/inog7iltiopo1avjbhak",
+      "published": "Tue, 08 Dec 2026 21:52:17 GMT",
+      "source": "MLB.com",
+      "title": "A rare feat: The 9 players to hit for the cycle for Cleveland",
+      "url": "https://www.mlb.com/guardians/news/every-cycle-in-cleveland-franchise-history"
     },
     {
       "author": "Mandy Bell, Tim Stebbins",
@@ -69,14 +77,6 @@
       "source": "MLB.com",
       "title": "Cleveland postpones 2027 Guards Fest",
       "url": "https://www.mlb.com/guardians/news/guardians-postpone-2027-fan-festival"
-    },
-    {
-      "author": "Mandy Bell",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/zybjcrmqke9dp7xvnxug",
-      "published": "Thu, 05 Nov 2026 17:52:00 GMT",
-      "source": "MLB.com",
-      "title": "Best Guardians of all time, by uniform number",
-      "url": "https://www.mlb.com/guardians/news/best-guardians-players-by-uniform-number"
     }
   ],
   "heroLine": "85\u201377.",
