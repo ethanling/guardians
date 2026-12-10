@@ -28,8 +28,16 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T21:05:22Z",
+  "generatedAt": "2026-12-10T09:41:50Z",
   "headlines": [
+    {
+      "author": "Tim Stebbins",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/mp7bfxdf0zhcjrczagom",
+      "published": "Thu, 10 Dec 2026 00:09:37 GMT",
+      "source": "MLB.com",
+      "title": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
+      "url": "https://www.mlb.com/guardians/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft"
+    },
     {
       "author": "Thomas Harrigan",
       "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/amcfxbc61s1dmexxq0xs",
@@ -37,14 +45,6 @@
       "source": "MLB.com",
       "title": "From 25-game winner to naval hero",
       "url": "https://www.mlb.com/guardians/news/bob-feller-enlists-in-navy-for-world-war-ii"
-    },
-    {
-      "author": "Ben Weinrib",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/nnn6i9tzeaeo9nir9cfd",
-      "published": "Wed, 09 Dec 2026 19:50:00 GMT",
-      "source": "MLB.com",
-      "title": "Minor League phase of Rule 5 Draft results, pick by pick",
-      "url": "https://www.mlb.com/guardians/news/2026-rule-5-draft-minor-league-phase"
     },
     {
       "author": "",
@@ -55,28 +55,28 @@
       "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
     },
     {
+      "author": "Ben Weinrib",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/zcac57kiq0f5o24giosw",
+      "published": "Wed, 09 Dec 2026 20:58:00 GMT",
+      "source": "MLB.com",
+      "title": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
+      "url": "https://www.mlb.com/guardians/news/2026-rule-5-draft-minor-league-phase"
+    },
+    {
+      "author": "Jonathan Mayo and Sam Dykstra",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796868274/mlb/casmitiuzggh3qsc0dsm",
+      "published": "Thu, 10 Dec 2026 02:00:00 GMT",
+      "source": "MLB.com",
+      "title": "The youngest ranked hitting prospect in each farm system",
+      "url": "https://www.mlb.com/guardians/news/youngest-ranked-hitting-prospect-on-each-team-2026"
+    },
+    {
       "author": "Tim Stebbins",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/inog7iltiopo1avjbhak",
       "published": "Tue, 08 Dec 2026 21:52:17 GMT",
       "source": "MLB.com",
       "title": "A rare feat: The 9 players to hit for the cycle for Cleveland",
       "url": "https://www.mlb.com/guardians/news/every-cycle-in-cleveland-franchise-history"
-    },
-    {
-      "author": "Mandy Bell, Tim Stebbins",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/ouactexdwv5rkgqm3ibc",
-      "published": "Mon, 07 Dec 2026 17:00:00 GMT",
-      "source": "MLB.com",
-      "title": "Cleveland's top 5 catchers: MLB.com's take",
-      "url": "https://www.mlb.com/guardians/news/guardians-catchers-all-time-ranking"
-    },
-    {
-      "author": "Tim Stebbins",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/hfhq9tk2bquubegwoqqf",
-      "published": "Mon, 07 Dec 2026 15:53:38 GMT",
-      "source": "MLB.com",
-      "title": "Cleveland postpones 2027 Guards Fest",
-      "url": "https://www.mlb.com/guardians/news/guardians-postpone-2027-fan-festival"
     }
   ],
   "heroLine": "85\u201377.",
