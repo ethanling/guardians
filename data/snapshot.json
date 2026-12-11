@@ -28,8 +28,16 @@
       }
     ]
   },
-  "generatedAt": "2026-12-11T03:32:07Z",
+  "generatedAt": "2026-12-11T20:56:35Z",
   "headlines": [
+    {
+      "author": "Matt Monagan",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/h0jogyhsxjtxwgikfkpk",
+      "published": "Fri, 11 Dec 2026 20:21:10 GMT",
+      "source": "MLB.com",
+      "title": "How Rocky Colavito somehow became the most popular athlete in South Dakota",
+      "url": "https://www.mlb.com/guardians/news/why-is-rocky-colavito-most-searched-player-in-south-dakota"
+    },
     {
       "author": "Mandy Bell",
       "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/emlobisb4edenancjbcj",
@@ -39,20 +47,20 @@
       "url": "https://www.mlb.com/guardians/news/guardians-best-debut-seasons"
     },
     {
-      "author": "Tim Stebbins",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/mp7bfxdf0zhcjrczagom",
-      "published": "Thu, 10 Dec 2026 00:09:37 GMT",
-      "source": "MLB.com",
-      "title": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
-      "url": "https://www.mlb.com/guardians/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft"
-    },
-    {
       "author": "",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
       "published": "Wed, 02 Dec 2026 05:05:34 GMT",
       "source": "MLB.com",
       "title": "FAQ on CBA negotiations between MLB and MLBPA",
       "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
+    },
+    {
+      "author": "Tim Stebbins",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/mp7bfxdf0zhcjrczagom",
+      "published": "Thu, 10 Dec 2026 00:09:37 GMT",
+      "source": "MLB.com",
+      "title": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
+      "url": "https://www.mlb.com/guardians/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft"
     },
     {
       "author": "Thomas Harrigan",
@@ -69,14 +77,6 @@
       "source": "MLB.com",
       "title": "Complete results of the 2026 Rule 5 Draft",
       "url": "https://www.mlb.com/guardians/news/2026-rule-5-draft-minor-league-phase"
-    },
-    {
-      "author": "Jonathan Mayo and Sam Dykstra",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796868274/mlb/casmitiuzggh3qsc0dsm",
-      "published": "Thu, 10 Dec 2026 15:15:00 GMT",
-      "source": "MLB.com",
-      "title": "The youngest ranked hitting prospect in each farm system",
-      "url": "https://www.mlb.com/guardians/news/youngest-ranked-hitting-prospect-on-each-team-2026"
     }
   ],
   "heroLine": "85\u201377.",
