@@ -28,8 +28,16 @@
       }
     ]
   },
-  "generatedAt": "2026-12-14T07:57:26Z",
+  "generatedAt": "2026-12-15T05:12:40Z",
   "headlines": [
+    {
+      "author": "Mandy Bell, Tim Stebbins",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/ezmevyzxtgiltttjiduo",
+      "published": "Wed, 14 Jan 2026 20:00:00 GMT",
+      "source": "MLB.com",
+      "title": "Guardians\u2019 Top 5 first basemen: MLB.com's take",
+      "url": "https://www.mlb.com/guardians/news/guardians-best-first-basemen-all-time-ranking"
+    },
     {
       "author": "Casey Drottar",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/cxutbj4y0w9wqg64eom7",
@@ -37,14 +45,6 @@
       "source": "MLB.com",
       "title": "Remembering Jason Giambi and the swing that saved Cleveland\u2019s 2013 season",
       "url": "https://www.mlb.com/guardians/news/jason-giambi-2013-season-saving-walk-off-homer-cleveland"
-    },
-    {
-      "author": "Tim Stebbins",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/w8nhlygxgifr5e5ddfcy",
-      "published": "Sat, 12 Dec 2026 02:27:14 GMT",
-      "source": "MLB.com",
-      "title": "From legends to presidents, Jacobs Field opened with a spectacle",
-      "url": "https://www.mlb.com/guardians/news/jacobs-progressive-field-first-game"
     },
     {
       "author": "",
@@ -55,12 +55,12 @@
       "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
     },
     {
-      "author": "Matt Monagan",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/h0jogyhsxjtxwgikfkpk",
-      "published": "Fri, 11 Dec 2026 20:21:10 GMT",
+      "author": "Tim Stebbins",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/w8nhlygxgifr5e5ddfcy",
+      "published": "Sat, 12 Dec 2026 02:27:14 GMT",
       "source": "MLB.com",
-      "title": "How Rocky Colavito somehow became the most popular athlete in South Dakota",
-      "url": "https://www.mlb.com/guardians/news/why-is-rocky-colavito-most-searched-player-in-south-dakota"
+      "title": "From legends to presidents, Jacobs Field opened with a spectacle",
+      "url": "https://www.mlb.com/guardians/news/jacobs-progressive-field-first-game"
     },
     {
       "author": "Mandy Bell",
@@ -71,12 +71,12 @@
       "url": "https://www.mlb.com/guardians/news/guardians-best-debut-seasons"
     },
     {
-      "author": "Tim Stebbins",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/mp7bfxdf0zhcjrczagom",
-      "published": "Thu, 10 Dec 2026 00:09:37 GMT",
+      "author": "Matt Monagan",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/h0jogyhsxjtxwgikfkpk",
+      "published": "Fri, 11 Dec 2026 20:21:10 GMT",
       "source": "MLB.com",
-      "title": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
-      "url": "https://www.mlb.com/guardians/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft"
+      "title": "How Rocky Colavito somehow became the most popular athlete in South Dakota",
+      "url": "https://www.mlb.com/guardians/news/why-is-rocky-colavito-most-searched-player-in-south-dakota"
     }
   ],
   "heroLine": "85\u201377.",
