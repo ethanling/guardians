@@ -28,8 +28,16 @@
       }
     ]
   },
-  "generatedAt": "2026-12-16T01:14:52Z",
+  "generatedAt": "2026-12-16T21:45:55Z",
   "headlines": [
+    {
+      "author": "Tim Stebbins",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/y5fru1sw1w7sjfehboy3",
+      "published": "Tue, 15 Dec 2026 20:03:07 GMT",
+      "source": "MLB.com",
+      "title": "These are the longest hitting streaks in Cleveland history",
+      "url": "https://www.mlb.com/guardians/news/longest-hitting-streaks-cleveland-franchise-history"
+    },
     {
       "author": "Tim Stebbins",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/opsukjuoxrcdltfd7jcj",
@@ -39,20 +47,20 @@
       "url": "https://www.mlb.com/guardians/news/snow-postponed-start-of-cleveland-2007-season-at-progressive-field"
     },
     {
-      "author": "Mandy Bell, Tim Stebbins",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/ezmevyzxtgiltttjiduo",
-      "published": "Wed, 14 Jan 2026 20:00:00 GMT",
-      "source": "MLB.com",
-      "title": "Guardians\u2019 Top 5 first basemen: MLB.com's take",
-      "url": "https://www.mlb.com/guardians/news/guardians-best-first-basemen-all-time-ranking"
-    },
-    {
       "author": "",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
       "published": "Wed, 02 Dec 2026 05:05:34 GMT",
       "source": "MLB.com",
       "title": "FAQ on CBA negotiations between MLB and MLBPA",
       "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
+    },
+    {
+      "author": "Mandy Bell, Tim Stebbins",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/ezmevyzxtgiltttjiduo",
+      "published": "Wed, 14 Jan 2026 20:00:00 GMT",
+      "source": "MLB.com",
+      "title": "Guardians\u2019 Top 5 first basemen: MLB.com's take",
+      "url": "https://www.mlb.com/guardians/news/guardians-best-first-basemen-all-time-ranking"
     },
     {
       "author": "Sam Dykstra",
@@ -69,14 +77,6 @@
       "source": "MLB.com",
       "title": "Remembering Jason Giambi and the swing that saved Cleveland\u2019s 2013 season",
       "url": "https://www.mlb.com/guardians/news/jason-giambi-2013-season-saving-walk-off-homer-cleveland"
-    },
-    {
-      "author": "Tim Stebbins",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/w8nhlygxgifr5e5ddfcy",
-      "published": "Sat, 12 Dec 2026 02:27:14 GMT",
-      "source": "MLB.com",
-      "title": "From legends to presidents, Jacobs Field opened with a spectacle",
-      "url": "https://www.mlb.com/guardians/news/jacobs-progressive-field-first-game"
     }
   ],
   "heroLine": "85\u201377.",
