@@ -28,8 +28,16 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T05:12:40Z",
+  "generatedAt": "2026-12-16T01:14:52Z",
   "headlines": [
+    {
+      "author": "Tim Stebbins",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/opsukjuoxrcdltfd7jcj",
+      "published": "Tue, 15 Dec 2026 13:59:55 GMT",
+      "source": "MLB.com",
+      "title": "Cleveland weathered the storm when snow disrupted start of 2007 season",
+      "url": "https://www.mlb.com/guardians/news/snow-postponed-start-of-cleveland-2007-season-at-progressive-field"
+    },
     {
       "author": "Mandy Bell, Tim Stebbins",
       "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/ezmevyzxtgiltttjiduo",
@@ -37,14 +45,6 @@
       "source": "MLB.com",
       "title": "Guardians\u2019 Top 5 first basemen: MLB.com's take",
       "url": "https://www.mlb.com/guardians/news/guardians-best-first-basemen-all-time-ranking"
-    },
-    {
-      "author": "Casey Drottar",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/cxutbj4y0w9wqg64eom7",
-      "published": "Sun, 13 Dec 2026 21:48:42 GMT",
-      "source": "MLB.com",
-      "title": "Remembering Jason Giambi and the swing that saved Cleveland\u2019s 2013 season",
-      "url": "https://www.mlb.com/guardians/news/jason-giambi-2013-season-saving-walk-off-homer-cleveland"
     },
     {
       "author": "",
@@ -55,28 +55,28 @@
       "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
     },
     {
+      "author": "Sam Dykstra",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qkf55muz5gdbkjfy1jrm",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "source": "MLB.com",
+      "title": "Who will be the No. 1 prospect in each system one year from now?",
+      "url": "https://www.mlb.com/guardians/news/predicting-each-team-s-top-prospect-at-end-of-2027"
+    },
+    {
+      "author": "Casey Drottar",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/cxutbj4y0w9wqg64eom7",
+      "published": "Sun, 13 Dec 2026 21:48:42 GMT",
+      "source": "MLB.com",
+      "title": "Remembering Jason Giambi and the swing that saved Cleveland\u2019s 2013 season",
+      "url": "https://www.mlb.com/guardians/news/jason-giambi-2013-season-saving-walk-off-homer-cleveland"
+    },
+    {
       "author": "Tim Stebbins",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/w8nhlygxgifr5e5ddfcy",
       "published": "Sat, 12 Dec 2026 02:27:14 GMT",
       "source": "MLB.com",
       "title": "From legends to presidents, Jacobs Field opened with a spectacle",
       "url": "https://www.mlb.com/guardians/news/jacobs-progressive-field-first-game"
-    },
-    {
-      "author": "Mandy Bell",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/emlobisb4edenancjbcj",
-      "published": "Thu, 10 Dec 2026 17:45:00 GMT",
-      "source": "MLB.com",
-      "title": "Top 5 debut seasons in Cleveland history",
-      "url": "https://www.mlb.com/guardians/news/guardians-best-debut-seasons"
-    },
-    {
-      "author": "Matt Monagan",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/h0jogyhsxjtxwgikfkpk",
-      "published": "Fri, 11 Dec 2026 20:21:10 GMT",
-      "source": "MLB.com",
-      "title": "How Rocky Colavito somehow became the most popular athlete in South Dakota",
-      "url": "https://www.mlb.com/guardians/news/why-is-rocky-colavito-most-searched-player-in-south-dakota"
     }
   ],
   "heroLine": "85\u201377.",
