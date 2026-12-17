@@ -28,8 +28,16 @@
       }
     ]
   },
-  "generatedAt": "2026-12-17T02:28:13Z",
+  "generatedAt": "2026-12-17T21:15:29Z",
   "headlines": [
+    {
+      "author": "Mandy Bell",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/v1613080786/mlb/rznj1g64jumaommrniw9",
+      "published": "Thu, 17 Dec 2026 17:27:00 GMT",
+      "source": "MLB.com",
+      "title": "Guardians' Top 5 homegrown Draft picks",
+      "url": "https://www.mlb.com/guardians/news/guardians-best-homegrown-draft-picks"
+    },
     {
       "author": "Tim Stebbins",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/y5fru1sw1w7sjfehboy3",
@@ -39,20 +47,20 @@
       "url": "https://www.mlb.com/guardians/news/longest-hitting-streaks-cleveland-franchise-history"
     },
     {
-      "author": "Jim Callis, Jonathan Mayo and Sam Dykstra",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/r4c5x3dxzfbovcd4jzj8",
-      "published": "Thu, 17 Dec 2026 00:23:15 GMT",
-      "source": "MLB.com",
-      "title": "The youngest ranked pitching prospect in each farm system",
-      "url": "https://www.mlb.com/guardians/news/youngest-ranked-pitching-prospect-on-each-team-2026"
-    },
-    {
       "author": "",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
       "published": "Wed, 02 Dec 2026 05:05:34 GMT",
       "source": "MLB.com",
       "title": "FAQ on CBA negotiations between MLB and MLBPA",
       "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
+    },
+    {
+      "author": "Jim Callis, Jonathan Mayo and Sam Dykstra",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/r4c5x3dxzfbovcd4jzj8",
+      "published": "Thu, 17 Dec 2026 00:23:15 GMT",
+      "source": "MLB.com",
+      "title": "The youngest ranked pitching prospect in each farm system",
+      "url": "https://www.mlb.com/guardians/news/youngest-ranked-pitching-prospect-on-each-team-2026"
     },
     {
       "author": "Tim Stebbins",
@@ -69,14 +77,6 @@
       "source": "MLB.com",
       "title": "Guardians\u2019 Top 5 first basemen: MLB.com's take",
       "url": "https://www.mlb.com/guardians/news/guardians-best-first-basemen-all-time-ranking"
-    },
-    {
-      "author": "Sam Dykstra",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qkf55muz5gdbkjfy1jrm",
-      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "source": "MLB.com",
-      "title": "Who will be the No. 1 prospect in each system one year from now?",
-      "url": "https://www.mlb.com/guardians/news/predicting-each-team-s-top-prospect-at-end-of-2027"
     }
   ],
   "heroLine": "85\u201377.",
