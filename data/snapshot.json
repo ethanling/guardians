@@ -28,7 +28,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-18T18:56:52Z",
+  "generatedAt": "2026-12-20T06:22:56Z",
   "headlines": [
     {
       "author": "Tim Stebbins",
@@ -39,12 +39,12 @@
       "url": "https://www.mlb.com/guardians/news/shin-soo-choo-2009-walk-off-single-seagulls"
     },
     {
-      "author": "Mandy Bell",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/v1613080786/mlb/rznj1g64jumaommrniw9",
-      "published": "Thu, 17 Dec 2026 17:27:00 GMT",
+      "author": "Benjamin Hill",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ivw9fs9uhbaaxxqykwnz",
+      "published": "Sun, 20 Dec 2026 00:45:17 GMT",
       "source": "MLB.com",
-      "title": "Guardians' Top 5 homegrown Draft picks",
-      "url": "https://www.mlb.com/guardians/news/guardians-best-homegrown-draft-picks"
+      "title": "The best Minor League promos of 2026 -- one from every organization",
+      "url": "https://www.mlb.com/guardians/news/best-minor-league-promos-from-every-farm-system-in-2026"
     },
     {
       "author": "",
@@ -53,6 +53,14 @@
       "source": "MLB.com",
       "title": "FAQ on CBA negotiations between MLB and MLBPA",
       "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
+    },
+    {
+      "author": "Mandy Bell",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/v1613080786/mlb/rznj1g64jumaommrniw9",
+      "published": "Thu, 17 Dec 2026 17:27:00 GMT",
+      "source": "MLB.com",
+      "title": "Guardians' Top 5 homegrown Draft picks",
+      "url": "https://www.mlb.com/guardians/news/guardians-best-homegrown-draft-picks"
     },
     {
       "author": "Tim Stebbins",
@@ -69,14 +77,6 @@
       "source": "MLB.com",
       "title": "The youngest ranked pitching prospect in each farm system",
       "url": "https://www.mlb.com/guardians/news/youngest-ranked-pitching-prospect-on-each-team-2026"
-    },
-    {
-      "author": "Tim Stebbins",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/opsukjuoxrcdltfd7jcj",
-      "published": "Tue, 15 Dec 2026 13:59:55 GMT",
-      "source": "MLB.com",
-      "title": "Cleveland weathered the storm when snow disrupted start of 2007 season",
-      "url": "https://www.mlb.com/guardians/news/snow-postponed-start-of-cleveland-2007-season-at-progressive-field"
     }
   ],
   "heroLine": "85\u201377.",
