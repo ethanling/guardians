@@ -28,8 +28,16 @@
       }
     ]
   },
-  "generatedAt": "2026-12-21T08:57:40Z",
+  "generatedAt": "2026-12-21T18:59:51Z",
   "headlines": [
+    {
+      "author": "Mandy Bell",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/y3sjxx98wg938zxezkdf",
+      "published": "Mon, 21 Dec 2026 18:02:00 GMT",
+      "source": "MLB.com",
+      "title": "Cleveland's Top 5 second basemen",
+      "url": "https://www.mlb.com/guardians/news/best-second-basemen-in-cleveland-history"
+    },
     {
       "author": "Tim Stebbins",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/huq8wzst2mrxixcvvjry",
@@ -39,20 +47,20 @@
       "url": "https://www.mlb.com/guardians/news/shin-soo-choo-2009-walk-off-single-seagulls"
     },
     {
-      "author": "Theo DeRosa",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/druka4dx9qi4woyoanex",
-      "published": "Mon, 21 Dec 2026 02:46:25 GMT",
-      "source": "MLB.com",
-      "title": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
-      "url": "https://www.mlb.com/guardians/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot"
-    },
-    {
       "author": "",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
       "published": "Wed, 02 Dec 2026 05:05:34 GMT",
       "source": "MLB.com",
       "title": "FAQ on CBA negotiations between MLB and MLBPA",
       "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
+    },
+    {
+      "author": "Theo DeRosa",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/druka4dx9qi4woyoanex",
+      "published": "Mon, 21 Dec 2026 02:46:25 GMT",
+      "source": "MLB.com",
+      "title": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
+      "url": "https://www.mlb.com/guardians/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot"
     },
     {
       "author": "Kelsie Heneghan",
@@ -69,14 +77,6 @@
       "source": "MLB.com",
       "title": "The best Minor League promos of 2026 -- one from every organization",
       "url": "https://www.mlb.com/guardians/news/best-minor-league-promos-from-every-farm-system-in-2026"
-    },
-    {
-      "author": "Mandy Bell",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/v1613080786/mlb/rznj1g64jumaommrniw9",
-      "published": "Thu, 17 Dec 2026 17:27:00 GMT",
-      "source": "MLB.com",
-      "title": "Guardians' Top 5 homegrown Draft picks",
-      "url": "https://www.mlb.com/guardians/news/guardians-best-homegrown-draft-picks"
     }
   ],
   "heroLine": "85\u201377.",
