@@ -28,7 +28,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-21T02:09:00Z",
+  "generatedAt": "2026-12-21T08:57:40Z",
   "headlines": [
     {
       "author": "Tim Stebbins",
@@ -39,12 +39,12 @@
       "url": "https://www.mlb.com/guardians/news/shin-soo-choo-2009-walk-off-single-seagulls"
     },
     {
-      "author": "Kelsie Heneghan",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/m2hluggtpqzzvilzwruh",
-      "published": "Sun, 20 Dec 2026 23:55:00 GMT",
+      "author": "Theo DeRosa",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/druka4dx9qi4woyoanex",
+      "published": "Mon, 21 Dec 2026 02:46:25 GMT",
       "source": "MLB.com",
-      "title": "2026 by the numbers: The Year in Prospects",
-      "url": "https://www.mlb.com/guardians/news/mlb-pipeline-2026-by-the-numbers"
+      "title": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
+      "url": "https://www.mlb.com/guardians/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot"
     },
     {
       "author": "",
@@ -53,6 +53,14 @@
       "source": "MLB.com",
       "title": "FAQ on CBA negotiations between MLB and MLBPA",
       "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
+    },
+    {
+      "author": "Kelsie Heneghan",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/m2hluggtpqzzvilzwruh",
+      "published": "Sun, 20 Dec 2026 23:55:00 GMT",
+      "source": "MLB.com",
+      "title": "2026 by the numbers: The Year in Prospects",
+      "url": "https://www.mlb.com/guardians/news/mlb-pipeline-2026-by-the-numbers"
     },
     {
       "author": "Benjamin Hill",
@@ -69,14 +77,6 @@
       "source": "MLB.com",
       "title": "Guardians' Top 5 homegrown Draft picks",
       "url": "https://www.mlb.com/guardians/news/guardians-best-homegrown-draft-picks"
-    },
-    {
-      "author": "Tim Stebbins",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/y5fru1sw1w7sjfehboy3",
-      "published": "Tue, 15 Dec 2026 20:03:07 GMT",
-      "source": "MLB.com",
-      "title": "These are the longest hitting streaks in Cleveland history",
-      "url": "https://www.mlb.com/guardians/news/longest-hitting-streaks-cleveland-franchise-history"
     }
   ],
   "heroLine": "85\u201377.",
