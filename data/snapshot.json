@@ -28,8 +28,16 @@
       }
     ]
   },
-  "generatedAt": "2026-12-30T07:55:54Z",
+  "generatedAt": "2026-12-30T22:07:04Z",
   "headlines": [
+    {
+      "author": "Ben Weinrib",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gbtswcnrlynt6q7fgcys",
+      "published": "Wed, 30 Dec 2026 20:30:00 GMT",
+      "source": "MLB.com",
+      "title": "These 10 prospects are one tool away",
+      "url": "https://www.mlb.com/guardians/news/potential-breakout-prospects-missing-one-tool"
+    },
     {
       "author": "Mandy Bell, Tim Stebbins",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/yv1ehgiek2f7lc4imnyk",
@@ -39,20 +47,20 @@
       "url": "https://www.mlb.com/guardians/news/guardians-third-baseman-all-time-ranking"
     },
     {
-      "author": "Ben Weinrib",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/pe3ccdnrysxvivoneusy",
-      "published": "Wed, 30 Dec 2026 05:12:00 GMT",
-      "source": "MLB.com",
-      "title": "20 exciting prospects set for professional debuts in 2027",
-      "url": "https://www.mlb.com/guardians/news/top-prospects-set-for-minor-league-debuts-in-2027"
-    },
-    {
       "author": "",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ook55ujg0dxejoxfyu0w",
       "published": "Wed, 02 Dec 2026 05:05:34 GMT",
       "source": "MLB.com",
       "title": "FAQ on CBA negotiations between MLB and MLBPA",
       "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
+    },
+    {
+      "author": "Ben Weinrib",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/pe3ccdnrysxvivoneusy",
+      "published": "Wed, 30 Dec 2026 05:12:00 GMT",
+      "source": "MLB.com",
+      "title": "20 exciting prospects set for professional debuts in 2027",
+      "url": "https://www.mlb.com/guardians/news/top-prospects-set-for-minor-league-debuts-in-2027"
     },
     {
       "author": "Jonathan Mayo, Jim Callis and Sam Dykstra",
@@ -69,14 +77,6 @@
       "source": "MLB.com",
       "title": "Best gift each team has ever received",
       "url": "https://www.mlb.com/guardians/news/best-gift-for-every-mlb-team"
-    },
-    {
-      "author": "Casey Harrison",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/vurymckzsxaxsijk6sgs",
-      "published": "Thu, 24 Dec 2026 14:25:00 GMT",
-      "source": "MLB.com",
-      "title": "Guardians no-hitter history",
-      "url": "https://www.mlb.com/guardians/news/guardians-no-hitters"
     }
   ],
   "heroLine": "85\u201377.",
