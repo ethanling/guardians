@@ -28,7 +28,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-31T18:47:53Z",
+  "generatedAt": "2027-01-01T00:39:59Z",
   "headlines": [
     {
       "author": "Mandy Bell, Tim Stebbins",
@@ -39,12 +39,12 @@
       "url": "https://www.mlb.com/guardians/news/guardians-all-time-single-season-roster"
     },
     {
-      "author": "Ben Weinrib",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gbtswcnrlynt6q7fgcys",
-      "published": "Wed, 30 Dec 2026 20:30:00 GMT",
+      "author": "Jim Callis, Jonathan Mayo and Ben Weinrib",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/mmu0uvqecz6fqn5jqysf",
+      "published": "Thu, 31 Dec 2026 22:33:10 GMT",
       "source": "MLB.com",
-      "title": "These 10 prospects are one tool away",
-      "url": "https://www.mlb.com/guardians/news/potential-breakout-prospects-missing-one-tool"
+      "title": "10 prospect storylines to watch in 2027",
+      "url": "https://www.mlb.com/guardians/news/pipeline-podcast-10-prospect-storylines-in-2027"
     },
     {
       "author": "",
@@ -53,6 +53,14 @@
       "source": "MLB.com",
       "title": "FAQ on CBA negotiations between MLB and MLBPA",
       "url": "https://www.mlb.com/guardians/news/why-is-there-a-lockout-in-mlb-2026-27"
+    },
+    {
+      "author": "Ben Weinrib",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gbtswcnrlynt6q7fgcys",
+      "published": "Wed, 30 Dec 2026 20:30:00 GMT",
+      "source": "MLB.com",
+      "title": "These 10 prospects are one tool away",
+      "url": "https://www.mlb.com/guardians/news/potential-breakout-prospects-missing-one-tool"
     },
     {
       "author": "Mandy Bell, Tim Stebbins",
@@ -69,14 +77,6 @@
       "source": "MLB.com",
       "title": "20 exciting prospects set for professional debuts in 2027",
       "url": "https://www.mlb.com/guardians/news/top-prospects-set-for-minor-league-debuts-in-2027"
-    },
-    {
-      "author": "Jonathan Mayo, Jim Callis and Sam Dykstra",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1797030828/mlb/cmxxesj7wfgumccomatx",
-      "published": "Sun, 27 Dec 2026 20:38:00 GMT",
-      "source": "MLB.com",
-      "title": "Here are the breakout prospects of the year -- one for each team",
-      "url": "https://www.mlb.com/guardians/news/one-breakout-prospect-from-each-mlb-club-2026"
     }
   ],
   "heroLine": "85\u201377.",
